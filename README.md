@@ -35,7 +35,7 @@ Using **ChatGPT** and **Google Gemini** as analytical copilots, the simulation f
 | **Task 1** | Exploratory Data Analysis (EDA) | `Exploratory Data Analysis.pdf` |
 | **Task 2** | Predictive Model Plan | `Task2_ModelPlan.pdf` |
 | **Task 3** | Stakeholder Report & Recommendations | `Business_Summary_Report.pdf` |
-| **Task 4** | AI-Powered Collections System Concept | `Presentation_TATAIQ.pptx` |
+| **Task 4** | AI-Powered Collections System Concept | `Presentation_TATAIQ.pdf` |
 
 ---
 
